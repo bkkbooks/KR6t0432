@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0432/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0432/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0432_001-T.yaml, hash: 'sha256:44fb70ed1da0ec24d2f6271f3d2cbdd2dd981f6ec30f3cbfeb029871d6d2f155'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0432_001-T.markers.yaml, hash: 'sha256:0fee06453ecf22a940493ad1cc97da3416b4353efc58643b07baaac6bc2b69f1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7498
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0432_T_001-0865c13.h.1
+    span:
+    - body
+    - 0
+    - 7498
+  label: 音曲祕要抄
+  type: section
+  level: 2
+metadata:
+  title: 音曲祕要抄
+  identifiers:
+    krp: KR6t0432
+    canon: T
+    vol: '84'
+    'no': '2721'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0432.xml
+  edition:
+    short: T
+hash: sha256:d47914b9e32e09fc13c22367d2ba3d6c6e0a8c8b65008749f65fbbf303e2e488

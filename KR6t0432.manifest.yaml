@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0432/v1
+canonical_location: https://kanripo.org/bkk/KR6t0432/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0432_001.yaml, hash: 'sha256:22569bf6efb5cc164729fbde3f58c3ae01e66914ec6a7e8881f687bba0199fae'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0432_001.markers.yaml, hash: 'sha256:ef49cccb96a14aef508f8bb2bf3dc5bcd4fff8304dbb5d959cda803efdbb1ce6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 7498
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0432_T_001-0865c13.h.1
+    span:
+    - body
+    - 0
+    - 7498
+  label: 音曲祕要抄
+  type: section
+  level: 2
+metadata:
+  title: 音曲祕要抄
+  identifiers:
+    krp: KR6t0432
+    canon: T
+    vol: '84'
+    'no': '2721'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0432.xml
+  edition:
+    short: bkk
+hash: sha256:b27d3672acc8f4b7384f4929aeb9dce211ec7e73f982cf8ed4124bc19faf98d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
